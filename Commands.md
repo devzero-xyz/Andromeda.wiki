@@ -10,7 +10,7 @@
 * `*status` | Returns the status of the bot (Uptime, server, ect)
 * `*list channels` | Returns the list of channels the bot occupies in a PM to the user
 * `*calc` | Calculator (Alpha)
-* '*echo <text> | Returns text given (+color for color, +reset for normal text, +b for bold, +i for italic)
+* `*echo <text>` | Returns text given (+color for color, +reset for normal text, +b for bold, +i for italic)
 
 ## **Admin Commands**
 
