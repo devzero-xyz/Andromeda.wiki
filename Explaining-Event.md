@@ -5,7 +5,7 @@ event is always used when creating commands and handlers inside plugins for Andr
 
 What events contains:  
 An example \/  
-event: "type: pubmsg, source: BWBellairs!~bwbellair@botters/BWBellairs, target: #ezzybot, arguments: ['+>> str(event)'], tags: []"  
+```event: "type: pubmsg, source: BWBellairs!~bwbellair@botters/BWBellairs, target: #ezzybot, arguments: ['+>> str(event)'], tags: []"  ```
 When viewing the messages in terminal or in your bots log, "type" is shown as "command"
 
 type: The type of message received from the server (EDITOR: list types here)  
@@ -19,4 +19,4 @@ tags: This is quite difficult to explain so heres the link instead (http://ircv3
 Explaining Arguments:
 Arguments is different for each message type, the different types of arguments will be explained below.  
 * on_pubmsg: The first argument will be the message received ("Everything after :")  
--- command: pubmsg, source: zz!watching@pisg/dev/zz, target: #ezzybot, arguments: ['<3'], tags: None
+```-- command: pubmsg, source: zz!watching@pisg/dev/zz, target: #ezzybot, arguments: ['<3'], tags: None```
